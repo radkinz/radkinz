@@ -14,14 +14,16 @@ Most of my serious robotics and research work reside in **private repos**.
 This GitHub shows how I think, build, and experiment in public and often a culmination of projects I make to just have a laugh with my friends.
 
 ## Fun Facts
-Outside of robots and programming, I love DJing, skating, and rock climbing. I also love music so if you're curious what I'm listening to then see below.
+Outside of robots and programming, I love DJing, skating, and rock climbing. Find me on [Spotify](https://open.spotify.com/user/2j3ftvoq8cyibf9fdhm3sly56) or [SoundCloud](https://soundcloud.com/radkinz).
 <table>
   <tr>
     <td width="45%" valign="middle">
-      <img
-        src="https://spotify-github-profile.kittinanx.com/api/view?uid=2j3ftvoq8cyibf9fdhm3sly56&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&mode=dark&bar_color=53b14f&bar_color_cover=false"
+      <a href="https://open.spotify.com/user/2j3ftvoq8cyibf9fdhm3sly56">
+      <img alt="Open River’s Spotify profile"
+        src="https://spotify-github-profile.kittinanx.com/api/view?uid=2j3ftvoq8cyibf9fdhm3sly56&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&mode=dark&bar_color=53b14f&bar_color_cover=false"
         width="100%"
       />
+      </a>
     </td>
     <td width="55%" valign="middle">
       <img src="https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&pool=10" width="100%" />

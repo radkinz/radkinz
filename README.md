@@ -6,7 +6,7 @@ Most of my code these days is in private Strata repos, so there’s a lot you ca
 
 [Portfolio](https://radkinz.com) · [Strata](https://stratarobotics.com) · [SoundCloud](https://soundcloud.com/radkinz/tracks)
 
-## Robots you can actually look at
+## Recent projects
 
 - **[Mobile manipulation thesis](https://github.com/radkinz/mobile-manipulation-thesis)**: if something is out of reach, should a robot drive closer or stretch its arm? I trained one in MuJoCo to figure it out. It hit the target in all 100 test episodes and barely used its base.
 - **[Autonomous bin retrieval](https://github.com/radkinz/2.12-MobileRobot)**: a robot that finds bins and brings them back. I worked on vision, localization, and motor control.

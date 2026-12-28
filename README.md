@@ -17,10 +17,10 @@ Outside of robotics, I DJ, skate, and climb.
 
 ## Latest tracks
 
-[![Listen to my latest upload on SoundCloud](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=1)](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=1&listen=1)
+[![music baby heavenly remix](assets/releases/track-1.svg)](https://soundcloud.com/radkinz/music-baby-heavenly-remix)
 
-[![Listen to my second latest upload on SoundCloud](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=2)](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=2&listen=1)
+[![shocker the transgender is alone on thanksgiving](assets/releases/track-2.svg)](https://soundcloud.com/radkinz/01-rec-2026-11-26)
 
-[![Listen to my third latest upload on SoundCloud](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=3)](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=3&listen=1)
+[![bro listens to ninajirachi one time and its his whole personality](assets/releases/track-3.svg)](https://soundcloud.com/radkinz/bro-listens-to-ninajirachi-one)
 
 [All my tracks on SoundCloud →](https://soundcloud.com/radkinz/tracks)

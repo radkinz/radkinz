@@ -1,0 +1,19 @@
+name: Refresh public SoundCloud uploads
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 8,20 * * *'
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m pip install requests
+          python3 refresh.py
+          git config user.name radkinz
+          git config user.email 81705278+radkinz@users.noreply.github.com
+          git add README.md assets/releases
+          git diff --cached --quiet || (git commit -m 'Refresh public SoundCloud releases' && git push)

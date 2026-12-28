@@ -2,9 +2,7 @@
 
 I build robots! Right now I’m a founding autonomy engineer at [Strata Robotics](https://stratarobotics.com), where we’re making heavy equipment that can move pallets around construction sites on its own.
 
-Most of my code these days is in private Strata repos, so there’s a lot you can’t see here. My contribution graph does count it though (I mirror the daily totals from my work account).
-
-The stuff you can see is mostly from MIT, plus some slightly cursed side projects I made for my friends.
+Most of my code these days is in private Strata repos, so there’s a lot you can’t see here. The stuff you can see is mostly from MIT, plus some slightly cursed side projects I made for my friends.
 
 [Portfolio](https://radkinz.com) · [Strata](https://stratarobotics.com) · [SoundCloud](https://soundcloud.com/radkinz/tracks)
 

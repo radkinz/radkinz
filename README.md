@@ -15,7 +15,7 @@ This GitHub shows how I think, build, and experiment in public and often a culmi
 
 Outside of robotics, I DJ, skate, and climb.
 
-## Featured track
+## Latest track
 
 [![music baby heavenly remix](assets/releases/featured.svg)](https://soundcloud.com/radkinz/music-baby-heavenly-remix)
 

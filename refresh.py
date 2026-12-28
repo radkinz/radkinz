@@ -1,40 +1,25 @@
-import random
-import re
-import sys
+"""Update only the latest personal upload, preserving the last card on failure."""
 from pathlib import Path
+import re
+from scripts.soundcloud_svg import select, card
 
-p = Path("README.md")
-text = p.read_text()
-heading = "## Featured track\n"
-before, sep, rest = text.partition(heading)
-initial = not sep
-if initial:
-    before, sep, rest = text.partition("## Latest tracks\n")
-body, end, tail = rest.partition("[All my tracks on SoundCloud →]")
+profile = Path("README.md")
+text = profile.read_text()
+heading = "## Latest track\n"
+before, sep, rest = text.replace("## Featured track\n", heading).partition(heading)
+_, end, tail = rest.partition("[All my tracks on SoundCloud →]")
 if not sep or not end:
-    raise SystemExit("Unexpected README format")
-folder = Path("assets/releases")
-if initial:
-    choices = re.findall(r'^\[!\[.*?\]\(assets/releases/track-\d+\.svg\)\]\(https://soundcloud\.com/radkinz/[\w-]+\)$', body, re.M)
-    if not choices:
-        raise SystemExit("No existing cards")
-    line = random.choice(choices)
-    src = Path(re.search(r'assets/releases/track-\d+\.svg', line).group())
-    svg = src.read_text()
-    line = line.replace(str(src), "assets/releases/featured.svg")
-else:
-    from scripts.soundcloud_svg import tracks, card
-    items = tracks("radkinz")
-    options = [t for t in items if f"({t['url']})" not in body]
-    if not options:
-        sys.exit("No different upload available") if not items else sys.exit(0)
-    t = random.choice(options)
-    if not re.fullmatch(r'https://soundcloud.com/radkinz/[a-zA-Z0-9_-]+', t["url"]):
-        raise SystemExit("Unexpected track URL")
-    svg = card("radkinz", t, 1)
-    label = re.sub(r'[^\w .-]', '', t["title"]).strip() or "SoundCloud upload"
-    line = f'[![{label}](assets/releases/featured.svg)]({t["url"]})'
-svg = re.sub(r'>0[123]  /  SOUNDCLOUD', '>SOUNDCLOUD', svg)
-(folder / "featured.svg").write_text(svg)
-p.write_text(before + heading + "\n" + line + "\n\n" + end + tail)
-print(line)
+    raise SystemExit("Unexpected README layout")
+
+track = select("radkinz", mode="recent")
+url = track["url"]
+if not re.fullmatch(r"https://soundcloud.com/radkinz/[a-zA-Z0-9_-]+", url):
+    raise SystemExit("Unexpected uploader")
+svg = card("radkinz", track)
+file = Path("assets/releases/featured.svg")
+if "data:image/" not in svg and f"]({url})" in text and file.exists() and "data:image/" in file.read_text():
+    svg = file.read_text()
+label = re.sub(r'[^\w .-]', '', track["title"]).strip() or "Listen on SoundCloud"
+file.write_text(svg)
+profile.write_text(f"{before}{heading}\n[![{label}]({file})]({url})\n\n{end}{tail}")
+print(url)

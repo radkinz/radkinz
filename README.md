@@ -15,12 +15,8 @@ This GitHub shows how I think, build, and experiment in public and often a culmi
 
 Outside of robotics, I DJ, skate, and climb.
 
-## Latest tracks
+## Featured track
 
-[![music baby heavenly remix](assets/releases/track-1.svg)](https://soundcloud.com/radkinz/music-baby-heavenly-remix)
-
-[![shocker the transgender is alone on thanksgiving](assets/releases/track-2.svg)](https://soundcloud.com/radkinz/01-rec-2026-11-26)
-
-[![bro listens to ninajirachi one time and its his whole personality](assets/releases/track-3.svg)](https://soundcloud.com/radkinz/bro-listens-to-ninajirachi-one)
+[![music baby heavenly remix](assets/releases/featured.svg)](https://soundcloud.com/radkinz/music-baby-heavenly-remix)
 
 [All my tracks on SoundCloud →](https://soundcloud.com/radkinz/tracks)

@@ -1,19 +1,17 @@
-<h1>Hi there traveler, I'm River <img src="https://user-images.githubusercontent.com/81705278/122967910-fa9b5a00-d358-11eb-99ec-db00243bed5a.gif" height="30px"> </h1>
+# Hey, I’m River 👋
 
-![Python](https://img.shields.io/badge/Code-Python-38BDF8?style=flat&logo=python&logoColor=white&labelColor=6B7280)
-![JavaScript](https://img.shields.io/badge/Code-JavaScript-38BDF8?style=flat&logo=javascript&logoColor=white&labelColor=6B7280)
-![C++](https://img.shields.io/badge/Code-C%2B%2B-38BDF8?style=flat&logo=c%2B%2B&logoColor=white&labelColor=6B7280)
-![ROS](https://img.shields.io/badge/Framework-ROS2-38BDF8?style=flat&logo=ros&logoColor=white&labelColor=6B7280)
-![React](https://img.shields.io/badge/Framework-React-38BDF8?style=flat&logo=react&logoColor=white&labelColor=6B7280)
-![Linux](https://img.shields.io/badge/OS-Linux-38BDF8?style=flat&logo=linux&logoColor=white&labelColor=6B7280)
-![Arduino](https://img.shields.io/badge/Hardware-Arduino-38BDF8?style=flat&logo=arduino&logoColor=white&labelColor=6B7280)
+I build robots that move, manipulate objects, and work with people. At MIT, I worked on everything from embedded motor control to how a robot should respond when its human partner hesitates.
 
-I'm an undergrad at MIT studying robotics. I spend most of my time researching autonomy and human–robot interaction, but I also like making fun, slightly cursed projects on the side.
+[Portfolio](https://radkinz.com) · [Robotics projects](https://radkinz.com/#projects) · [SoundCloud](https://soundcloud.com/radkinz/tracks)
 
-Most of my serious robotics and research work reside in **private repos**.
-This GitHub shows how I think, build, and experiment in public and often a culmination of projects I make to just have a laugh with my friends.
+## Selected robotics projects
 
-Outside of robotics, I DJ, skate, and climb.
+- **[Mobile manipulation thesis](https://github.com/radkinz/mobile-manipulation-thesis)** — I trained a robot in MuJoCo to coordinate its base and arm. It reached the target in all 100 evaluation episodes but barely moved its base relative to the arm.
+- **[Autonomous bin retrieval](https://github.com/radkinz/2.12-MobileRobot)** — I worked on a robot that used vision, localization, and embedded motor control to find and retrieve bins.
+- **[Payload transport](https://github.com/radkinz/nonlinear-load-transport)** — I compared four controllers during hard braking. The one with the smallest tracking error also let the payload slide the farthest.
+- **[Human–robot co-manipulation](https://github.com/radkinz/emotion-guided-co-manipulation)** — Juan Alvarez and I explored how a robot could adapt while carrying a table with a human partner. Try the offline demo with synthetic inputs.
+
+I also make slightly cursed side projects for my friends. Away from the keyboard, I DJ, skate, and climb.
 
 ## Latest track
 

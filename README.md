@@ -1,17 +1,21 @@
 # Hey, I’m River 👋
 
-I build robots that move, manipulate objects, and work with people. At MIT, I worked on everything from embedded motor control to how a robot should respond when its human partner hesitates.
+I build robots! Right now I’m a founding autonomy engineer at [Strata Robotics](https://stratarobotics.com), where we’re making heavy equipment that can move pallets around construction sites on its own.
 
-[Portfolio](https://radkinz.com) · [Robotics projects](https://radkinz.com/#projects) · [SoundCloud](https://soundcloud.com/radkinz/tracks)
+Most of my code these days is in private Strata repos, so there’s a lot you can’t see here. My contribution graph does count it though (I mirror the daily totals from my work account).
 
-## Selected robotics projects
+The stuff you can see is mostly from MIT, plus some slightly cursed side projects I made for my friends.
 
-- **[Mobile manipulation thesis](https://github.com/radkinz/mobile-manipulation-thesis)** — I trained a robot in MuJoCo to coordinate its base and arm. It reached the target in all 100 evaluation episodes but barely moved its base relative to the arm.
-- **[Autonomous bin retrieval](https://github.com/radkinz/2.12-MobileRobot)** — I worked on a robot that used vision, localization, and embedded motor control to find and retrieve bins.
-- **[Payload transport](https://github.com/radkinz/nonlinear-load-transport)** — I compared four controllers during hard braking. The one with the smallest tracking error also let the payload slide the farthest.
-- **[Human–robot co-manipulation](https://github.com/radkinz/emotion-guided-co-manipulation)** — Juan Alvarez and I explored how a robot could adapt while carrying a table with a human partner. Try the offline demo with synthetic inputs.
+[Portfolio](https://radkinz.com) · [Strata](https://stratarobotics.com) · [SoundCloud](https://soundcloud.com/radkinz/tracks)
 
-I also make slightly cursed side projects for my friends. Away from the keyboard, I DJ, skate, and climb.
+## Robots you can actually look at
+
+- **[Mobile manipulation thesis](https://github.com/radkinz/mobile-manipulation-thesis)**: if something is out of reach, should a robot drive closer or stretch its arm? I trained one in MuJoCo to figure it out. It hit the target in all 100 test episodes and barely used its base.
+- **[Autonomous bin retrieval](https://github.com/radkinz/2.12-MobileRobot)**: a robot that finds bins and brings them back. I worked on vision, localization, and motor control.
+- **[Payload transport](https://github.com/radkinz/nonlinear-load-transport)**: I made four controllers slam on the brakes with a loose load on top. The one that tracked best also let the load slide the most.
+- **[Carrying a table with a robot](https://github.com/radkinz/emotion-guided-co-manipulation)**: Juan Alvarez and I looked at how a robot could adapt to the person on the other end of the table. There’s an offline demo with synthetic inputs.
+
+When I’m not doing robots, I DJ, skate, and climb.
 
 ## Latest track
 

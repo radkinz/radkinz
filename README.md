@@ -13,21 +13,14 @@ I'm an undergrad at MIT studying robotics. I spend most of my time researching a
 Most of my serious robotics and research work reside in **private repos**.
 This GitHub shows how I think, build, and experiment in public and often a culmination of projects I make to just have a laugh with my friends.
 
-## Fun Facts
-Outside of robots and programming, I love DJing, skating, and rock climbing. Find me on [Spotify](https://open.spotify.com/user/2j3ftvoq8cyibf9fdhm3sly56) or [SoundCloud](https://soundcloud.com/radkinz).
-<table>
-  <tr>
-    <td width="45%" valign="middle">
-      <a href="https://open.spotify.com/user/2j3ftvoq8cyibf9fdhm3sly56">
-      <img alt="Open River’s Spotify profile"
-        src="https://spotify-github-profile.kittinanx.com/api/view?uid=2j3ftvoq8cyibf9fdhm3sly56&cover_image=true&theme=spotify-embed&show_offline=true&background_color=121212&interchange=false&profanity=false&mode=dark&bar_color=53b14f&bar_color_cover=false"
-        width="100%"
-      />
-      </a>
-    </td>
-    <td width="55%" valign="middle">
-      <img src="https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&pool=10" width="100%" />
-    </td>
-  </tr>
-</table>
+Outside of robotics, I DJ, skate, and climb.
 
+## Latest tracks
+
+[![Listen to my latest upload on SoundCloud](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=1)](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=1&listen=1)
+
+[![Listen to my second latest upload on SoundCloud](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=2)](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=2&listen=1)
+
+[![Listen to my third latest upload on SoundCloud](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=3)](https://soundcloud-github-profile.vercel.app/api/soundcloud?user=radkinz&rank=3&listen=1)
+
+[All my tracks on SoundCloud →](https://soundcloud.com/radkinz/tracks)
